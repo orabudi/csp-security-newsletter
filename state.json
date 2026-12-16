@@ -1,125 +1,115 @@
 {
  "version": 2,
- "last_run": "2026-12-16T00:56:01+00:00",
+ "last_run": "2026-12-16T15:49:23+00:00",
  "feeds": {
   "aws/security-blog": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 20,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "azure/ms-security-blog": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 10,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "gcp/gcp-security-blog": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 20,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "aws/whats-new": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 100,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "azure/service-updates": {
    "consecutive_zero": 0,
-   "consecutive_fail": 0,
-   "last_count": 200,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "consecutive_fail": 1,
+   "last_count": 0,
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T00:56:01+00:00",
+   "last_error": "HTTP 403"
   },
   "gcp/release-notes": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
-   "last_count": 1799,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_count": 1801,
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-cloud-guard": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 22,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-identity": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 50,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-data-safe": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 50,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-network-firewall": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 12,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-ztpr": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 13,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-certificates": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 4,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-bastion": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 6,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-compute": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 50,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   },
   "oci/rn-objectstorage": {
    "consecutive_zero": 0,
    "consecutive_fail": 0,
    "last_count": 43,
-   "last_run": "2026-12-16T00:56:01+00:00",
-   "last_ok": "2026-12-16T00:56:01+00:00"
+   "last_run": "2026-12-16T15:49:23+00:00",
+   "last_ok": "2026-12-16T15:49:23+00:00"
   }
  },
  "runs": [
-  {
-   "at": "2026-09-22T09:38:41+00:00",
-   "raw": 1578,
-   "fresh": 6,
-   "shown": 2,
-   "overflow": 0,
-   "classifier": "keyword",
-   "delivered": [],
-   "failed_delivery": [],
-   "unavailable": []
-  },
   {
    "at": "2026-09-23T09:45:56+00:00",
    "raw": 1574,
@@ -770,6 +760,19 @@
    "delivered": [],
    "failed_delivery": [],
    "unavailable": []
+  },
+  {
+   "at": "2026-12-16T15:49:23+00:00",
+   "raw": 2201,
+   "fresh": 1,
+   "shown": 1,
+   "overflow": 0,
+   "classifier": "keyword",
+   "delivered": [],
+   "failed_delivery": [],
+   "unavailable": [
+    "azure/service-updates"
+   ]
   }
  ],
  "seen": {
@@ -6643,7 +6646,7 @@
   "fdcb6322de506f9e": "4909f1724616f666|2026-12-14",
   "c1cf88e13656a535": "e7789a4cafa59d80|2026-12-14",
   "f7ba5d60e1997e4f": "7afb2c5ec39be5f6|2026-12-14",
-  "45189f1227d09e18": "dbe2c8350f2a91d0|2026-12-14",
+  "45189f1227d09e18": "11d3ae1347175612|2026-12-14",
   "9354c7a59db77ccf": "9c3c81e45ee4c03c|2026-12-14",
   "715981832135d81a": "e69a7f5dd4a880b3|2026-12-14",
   "929e89d4a51d343f": "60e8bc71566260d4|2026-12-14",
@@ -6722,7 +6725,7 @@
   "79b0c922b6c32f82": "c57ce8e52cc7e586|2026-12-16",
   "f37b111326a4295b": "32c9c2c268395836|2026-12-16",
   "666cb28fef438898": "1b5bea812d5a91fc|2026-12-16",
-  "3d5ba66be739861d": "19c30b111c1d9413|2026-12-16",
+  "3d5ba66be739861d": "adc6fb13b47c0bf7|2026-12-16",
   "133a4ac44ed399cd": "876001c31d160e0c|2026-12-16",
   "2a8b71807d3eb52e": "15271c83e6c8e7df|2026-12-16",
   "9609f0b68b8e7eb4": "5ffe42a00714d404|2026-12-16",
@@ -6877,7 +6880,7 @@
   "b3b5f111bfb3222a": "1f985d9ce9fbb489|2026-12-16",
   "0cfc13251f9babf4": "2d66e24850799e20|2026-12-16",
   "923a3351eeb028d0": "1997a147e235cd80|2026-12-16",
-  "0176d8342c51ef97": "398f300dda41f2ff|2026-12-16",
+  "0176d8342c51ef97": "1997a147e235cd80|2026-12-16",
   "4a5ad09ea1349d28": "723453712d17e752|2026-12-16",
   "46d1b8be5916275d": "6a258db597dfa648|2026-12-16",
   "965b0ac16988b342": "b6442e497057482b|2026-12-16",
@@ -7354,6 +7357,11 @@
   "59c96ed9b6f5fa8c": "3516207ec7b389dc|2026-12-16",
   "681fb86e34bda844": "fbb170db63dbcab0|2026-12-16",
   "b420710f0f77a611": "fb120ee18a8ac2e9|2026-12-16",
-  "a479dfd7cd8200e5": "ef3ea3c2832ca0d5|2026-12-16"
+  "a479dfd7cd8200e5": "ef3ea3c2832ca0d5|2026-12-16",
+  "3944fe1fe0873ad9": "f4302628bf624368|2026-12-16",
+  "56760865eca03985": "8ca99a9c47e98593|2026-12-16",
+  "0b91dd7973a31e73": "19c30b111c1d9413|2026-12-16",
+  "aebfe8928908a418": "a160050ff2b4af64|2026-12-16",
+  "9f821c9d320e6333": "398f300dda41f2ff|2026-12-16"
  }
 }
