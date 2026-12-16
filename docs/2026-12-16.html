@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🔐 Cloud Security TLDR — Wed 16 Dec 2026</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 24px 16px;
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+    background: #f6f7f9; color: #16181d;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; background: #fff; border-radius: 10px;
+          padding: 28px 26px; border: 1px solid #e3e6ea; }
+  h1 { font-size: 21px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .date { color: #6b7280; font-size: 13px; margin: 0 0 18px; }
+  .lede { font-size: 15px; background: #f2f5ff; border-left: 3px solid #4557d4;
+          padding: 12px 14px; border-radius: 0 6px 6px 0; margin: 0 0 22px;
+          white-space: pre-line; }
+  .note { font-size: 14px; color: #6b7280; font-style: italic; margin: 0 0 18px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .07em;
+       margin: 26px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #e8eaee;
+       color: #374151; }
+  h2.action { color: #a4302a; border-bottom-color: #f2d3d0; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { margin: 0 0 11px; padding-left: 2px; font-size: 15px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em;
+         padding: 1px 6px; border-radius: 4px; background: #eef0f4; color: #4b5563;
+         margin-right: 7px; vertical-align: 1px; }
+  .tag.aws { background: #fdf0e3; color: #9a5b12; }
+  .tag.azure { background: #e7f0fd; color: #12539a; }
+  .tag.gcp { background: #e8f3ec; color: #1a6b3c; }
+  .tag.oci { background: #fbe9e9; color: #9c2a2a; }
+  .estate { font-size: 11px; color: #a4302a; font-weight: 600; margin-left: 4px; }
+  a { color: #2a49c4; }
+  a.src { font-size: 12px; color: #6b7280; text-decoration: none; white-space: nowrap; }
+  a.src:hover { text-decoration: underline; }
+  .overflow li { font-size: 14px; color: #4b5563; }
+  footer { margin-top: 30px; padding-top: 14px; border-top: 1px solid #e8eaee;
+           font-size: 12px; color: #6b7280; }
+  footer p { margin: 4px 0; }
+  .alert { color: #a4302a; font-weight: 600; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0e1013; color: #e6e8ec; }
+    .wrap { background: #16181d; border-color: #262a31; }
+    .lede { background: #171d33; border-left-color: #6f81ea; }
+    h2 { color: #c3c8d1; border-bottom-color: #262a31; }
+    h2.action { color: #f08b83; border-bottom-color: #4a2723; }
+    .tag { background: #24272e; color: #b6bcc7; }
+    .date, .note, a.src, footer, .overflow li { color: #9aa1ad; }
+    a { color: #93a5ff; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🔐 Cloud Security TLDR</h1>
+  <p class="date">Wed 16 Dec 2026</p>
+
+
+  <h2 class="action">⚠️ Action Needed</h2>
+  <ul>
+    <li>
+      <span class="tag aws">AWS</span>We&#39;re announcing availability changes to the following AWS services and features. Services and features entering Sunset The following services and features are entering sunset, and…      <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>(Google Cloud CLI) Deprecated Python 3.10. The minimum supported Python version is Python 3.11. (Google Cloud CLI) Google Cloud CLI will drop support for 32-bit…      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Cloud Scheduler is deprecating a legacy authentication method used by some jobs that target Pub/Sub. Starting January 19, 2027, Cloud Scheduler will authenticate to Pub/Sub…      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+  <h2 class="">🔑 Identity &amp; Access</h2>
+  <ul>
+    <li>
+      <span class="tag gcp">GCP</span>Added a warning to gcloud cluster-director clusters create and gcloud cluster-director clusters update when cluster nodes would use a service account with over-privileged project roles…<span class="estate">· you run this</span>      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag azure">Azure</span>AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs…      <a class="src" href="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Promoted gcloud agent-identity auth-providers resolve-authorization to GA.      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Updated gcloud transfer agents install so that an agent installed with --mount-directories limits transfer jobs to the mounted paths. The command now mounts the directories…      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+  <h2 class="">🔒 Data Protection</h2>
+  <ul>
+    <li>
+      <span class="tag aws">AWS</span>Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions. With India geographic…      <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Added --data-residency-compliant and --no-data-residency-compliant flags to gcloud model-armor floorsettings update to configure data residency compliance on Model Armor floor settings.      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+  <h2 class="">🌐 Network Security</h2>
+  <ul>
+    <li>
+      <span class="tag aws">AWS</span>Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway&#39;s newest capabilities…<span class="estate">· you run this</span>      <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag aws">AWS</span>AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates for issuing certificates. Applications, workloads, and devices can get…      <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Fixed an issue where gcloud compute disks snapshot ignored --guest-flush for regional disks in beta and GA. Fixed an issue where gcloud compute target-https-proxies create…      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+  <h2 class="">🛡️ Detection &amp; Response</h2>
+  <ul>
+    <li>
+      <span class="tag gcp">GCP</span>Spanner Graph algorithms are generally available ( GA ). You can invoke built-in graph algorithms in Spanner Graph queries for use cases such as fraud…<span class="estate">· you run this</span>      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+  <h2 class="">📋 Governance &amp; Compliance</h2>
+  <ul>
+    <li>
+      <span class="tag aws">AWS</span>November 20, 2025: Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook…      <a class="src" href="https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag aws">AWS</span>AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets…<span class="estate">· you run this</span>      <a class="src" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Added --kaj-enrollment-type flag to gcloud assured workloads create and gcloud assured workloads update to configure Key Access Transparency (KAT) enrollment for Assured Workloads V2.      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Added --ignore-conflicts flag to gcloud ai semantic-governance-policies create and gcloud ai semantic-governance-policies update to save a policy without checking it for conflicts with other policies…      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+
+  <h2>➕ Also today — lower impact</h2>
+  <ul class="overflow">
+    <li>
+      <span class="tag gcp">GCP</span>The following changes were added in 1.36.400-gke.397: Updated containerd registry hosts configuration so that GCR image pull token rotation no longer restarts containerd when registry…
+      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Added Regional Endpoints (REP) support for gcloud audit-manager commands.
+      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+    <li>
+      <span class="tag gcp">GCP</span>Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini platform…
+      <a class="src" href="https://docs.cloud.google.com/release-notes#December_15_2026">source&nbsp;↗</a>
+    </li>
+  </ul>
+
+  <footer>
+    <p>⚠️ sources unavailable today: none</p>
+    <p class="alert">⚙️ classifier ran in degraded mode (keyword) — precision is lower than usual</p>
+    <p>17 items shown, 3 lower-impact · generated 2026-12-16 00:55 UTC</p>
+  </footer>
+</div>
+</body>
+</html>
