@@ -1,0 +1,71 @@
+{
+ "run_at": "2026-12-25T11:57:22+00:00",
+ "classifier": {
+  "path": "keyword",
+  "calls": 0,
+  "unmatched_ids": [],
+  "omitted_ids": [],
+  "errors": [
+   "no LLM provider configured"
+  ]
+ },
+ "counts": {
+  "raw": 2455,
+  "fresh": 1,
+  "already_seen": 2454,
+  "prefiltered": 0,
+  "classified": 1,
+  "security": 0,
+  "shown": 0,
+  "overflow": 0
+ },
+ "per_source": {
+  "aws/security-blog": 20,
+  "azure/ms-security-blog": 10,
+  "gcp/gcp-security-blog": 20,
+  "aws/whats-new": 100,
+  "azure/service-updates": 200,
+  "gcp/release-notes": 1854,
+  "oci/rn-cloud-guard": 22,
+  "oci/rn-identity": 50,
+  "oci/rn-data-safe": 50,
+  "oci/rn-network-firewall": 13,
+  "oci/rn-ztpr": 13,
+  "oci/rn-certificates": 4,
+  "oci/rn-bastion": 6,
+  "oci/rn-compute": 50,
+  "oci/rn-objectstorage": 43
+ },
+ "unavailable": {},
+ "alerts": [],
+ "shown": [],
+ "overflow": [],
+ "dropped_not_security": [
+  {
+   "id": "88386b34edae5ff3",
+   "provider": "aws",
+   "source": "aws/whats-new",
+   "source_tier": 2,
+   "service": "Amazon EC2 M8a",
+   "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+   "published_at": "2026-12-24T18:09:00+00:00",
+   "blurb": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a…",
+   "content_hash": "59ec998203da0ac2",
+   "raw_category": "general:products/amazon-ec2,marketing:marchitecture/compute",
+   "status": null,
+   "is_security": false,
+   "category": "governance",
+   "tldr": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors…",
+   "impact": "medium",
+   "action_required": false,
+   "score": 50.0,
+   "promote_reason": null,
+   "estate_hit": "EC2",
+   "security_service_hit": null,
+   "classified_by": "keyword",
+   "drop_reason": "classified not security-relevant"
+  }
+ ],
+ "dropped_prefilter": []
+}
