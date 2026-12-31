@@ -1,0 +1,71 @@
+{
+ "run_at": "2026-12-31T12:53:16+00:00",
+ "classifier": {
+  "path": "keyword",
+  "calls": 0,
+  "unmatched_ids": [],
+  "omitted_ids": [],
+  "errors": [
+   "no LLM provider configured"
+  ]
+ },
+ "counts": {
+  "raw": 2301,
+  "fresh": 1,
+  "already_seen": 2300,
+  "prefiltered": 0,
+  "classified": 1,
+  "security": 1,
+  "shown": 1,
+  "overflow": 0
+ },
+ "per_source": {
+  "aws/security-blog": 20,
+  "azure/ms-security-blog": 10,
+  "gcp/gcp-security-blog": 20,
+  "aws/whats-new": 100,
+  "azure/service-updates": 200,
+  "gcp/release-notes": 1700,
+  "oci/rn-cloud-guard": 22,
+  "oci/rn-identity": 50,
+  "oci/rn-data-safe": 50,
+  "oci/rn-network-firewall": 13,
+  "oci/rn-ztpr": 13,
+  "oci/rn-certificates": 4,
+  "oci/rn-bastion": 6,
+  "oci/rn-compute": 50,
+  "oci/rn-objectstorage": 43
+ },
+ "unavailable": {},
+ "alerts": [],
+ "shown": [
+  {
+   "id": "281fd20a726aa4a5",
+   "provider": "azure",
+   "source": "azure/ms-security-blog",
+   "source_tier": 1,
+   "service": "AOF",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "published_at": "2026-12-30T21:00:00+00:00",
+   "blurb": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026 , this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. Each section helps security teams answer three questions…",
+   "content_hash": "28855d44101c9d60",
+   "raw_category": "AOF",
+   "status": null,
+   "is_security": true,
+   "category": "detection",
+   "tldr": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses…",
+   "impact": "medium",
+   "action_required": false,
+   "score": 85.0,
+   "promote_reason": null,
+   "estate_hit": null,
+   "security_service_hit": "Microsoft Defender",
+   "classified_by": "keyword",
+   "drop_reason": null
+  }
+ ],
+ "overflow": [],
+ "dropped_not_security": [],
+ "dropped_prefilter": []
+}
